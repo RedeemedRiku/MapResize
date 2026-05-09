@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: MapResize
+## Notes: Adds a drag handle to resize the default windowed world map.
+## Version: 1.0
+## Author: Backport
+
+MapResize.lua
